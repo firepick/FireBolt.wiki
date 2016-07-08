@@ -82,7 +82,7 @@ As low speed alignment proceeds, the drive will gradually become slightly quiete
 
 #### High Speed Alignment
 After the gears are properly meshed by low-speed alignment, 
-you will need to attach a load to the M5Duo for high speed alignment. 
+you will need to attach a light load to the M5Duo for high speed alignment. 
 The load is required to align the M5 bolts to the thrust axis. 
 You should therefore only tighten the M5 thin nuts with a load in place.
 
