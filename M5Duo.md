@@ -92,5 +92,5 @@ For high speed alignment using FireStep:
 1. High speed alignment:  `{"tstph":{"tv":0.2,"mv":8000,"pu":32000}}`
 
 After the gears settle in, grease the bolts and gears as they turn.
-Once the M5Duo is running smoothly, tighten remaining screws.
+Once the M5Duo is running smoothly, tighten remaining screws for thrust load.
 
