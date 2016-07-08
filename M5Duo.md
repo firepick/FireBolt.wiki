@@ -14,7 +14,7 @@ Applications for M5Duo include:
 ### Required Parts
 
 Electrical:
-* Nema14 stepper motor
+* Nema14 stepper motor (1)
 * any RepRap optical limit switch (1)
 
 Mechanical:
@@ -58,7 +58,7 @@ Fasteners:
 1. Attach limit switch to X40D21B510 bearing block with two M3x15mm screws and two M3 hex nuts.
 
 ### Drive Alignment
-A properly aligned FireBol&trade; drive  will function smoothly and quietly. However,
+A properly aligned FireBolt&trade; drive  will function smoothly and quietly. However,
 a mis-aligned drive may slip gears or not even turn. Alignment is broken down into two phases:
 
 1. Low-speed alignment uses low speed and high torque to mesh gears properly
