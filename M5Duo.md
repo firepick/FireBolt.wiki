@@ -87,6 +87,7 @@ The load is required to align the M5 bolts to the thrust axis.
 You should therefore only tighten the M5 thin nuts with a load in place.
 
 For high speed alignment using FireStep:
+
 1. Home: `{"homx":""}`
 1. High speed alignment:  `{"tstph":{"tv":0.2,"mv":8000,"pu":32000}}`
 
