@@ -59,7 +59,7 @@ Fasteners:
 
 ### Drive Alignment
 A properly aligned FireBolt&trade; drive  will function smoothly and quietly. However,
-a mis-aligned drive may slip gears or not even turn. Alignment is broken down into two phases:
+a mis-aligned drive may slip gears or not even turn. Alignment is conducted in two phases:
 
 1. Low-speed alignment uses low speed and high torque to mesh gears properly
 1. High-speed alignment uses drive vibrations to "rattle things into place"
