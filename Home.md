@@ -16,7 +16,7 @@ Use this wiki to help you choose, build and customize your own FireBolt&trade; d
 The smallest and quietest FireBolt&trade; drives are based on the metric M5 fully threaded hex cap bolt,
 which has a thread pitch of 0.8mm.
 M5 hex cap bolts are commonly available in fully threaded sizes up to 60mm, which is long enough for many Z-axis linear actuators.
-Fully threaded M5 hex cap bolts are available in sizes up to 100mm (although the longer bolts may be harder to come by).
+With some effort, you can find longer Fully threaded M5 hex cap bolts in sizes up to 100mm to suit your application.
 [This video](https://www.youtube.com/edit?o=U&video_id=sHDKxYc0n_I) shows an M5 60mm hex cap bolt.
 Of course, you can always create custom lengths from M5 threaded rod and use lock nuts.
 
