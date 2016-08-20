@@ -41,7 +41,7 @@ works much better than a random setup:
 **3D-printed:**
 * [X40N14 Nema 14 stepper bracket for 20x40mm extrusion](https://github.com/firepick/FireBolt/blob/master/STL/X40N14.stl) (1)
 * [X40D21B510 thrust bearing bracket](https://github.com/firepick/FireBolt/blob/master/STL/X40D21B510.stl) (1)
-* [GH17 herringbone pinion gear](https://github.com/firepick/FireGear/blob/master/H20/STL/GH17H5.stl) (1)
+* [GH17 herringbone pinion gear](https://github.com/firepick/FireGear/wiki/H20#gh17) (1)
 * [GH21M5 herringbone M5 load gear](https://github.com/firepick/FireGear/blob/master/H20/STL/GH21M5.stl) (2)
 
 ### Assembly
