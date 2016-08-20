@@ -14,7 +14,10 @@ Applications for M5Duo include:
 ### Required Parts
 
 Electrical:
-* Nema14 stepper motor (1)
+The choice of motor and stepper driver is critical. They all work, but the documented configuration
+works so much better since it relies on the TMC2100 Trinamic chip.
+* [Nema14 stepper motor](https://www.pololu.com/product/1209) (1)
+* [SilentStepStick](http://www.digikey.com/product-detail/en/trinamic-motion-control-gmbh/TMC-SILENTSTEPSTICK/1460-1159-ND/5724190) with heatsink VREF 1V (1)
 * any RepRap optical limit switch (1)
 
 Mechanical:
