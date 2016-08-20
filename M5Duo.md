@@ -13,20 +13,20 @@ Applications for M5Duo include:
 
 ### Required Parts
 
-Electrical:
+**Electrical:**
 The choice of motor and stepper driver is critical. They all work, but the documented configuration
 works so much better since it relies on the TMC2100 Trinamic chip.
 * [Nema14 stepper motor](https://www.pololu.com/product/1209) (1)
 * [SilentStepStick](http://www.digikey.com/product-detail/en/trinamic-motion-control-gmbh/TMC-SILENTSTEPSTICK/1460-1159-ND/5724190) with heatsink VREF 1V (1)
 * any RepRap optical limit switch (1)
 
-Mechanical:
+**Mechanical:**
 * Misumi 20x40 extrusion 180-300mm (1)
 * 5x10x4mm deep groove sealed bearing (4)
 * Teflon tape used for plumbing
 * Grease for lubrication
 
-Fasteners:
+**Fasteners:**
 * M5 hex cap fully threaded bolts &ge;50mm (2)
 * M5 hex nuts, preferably thin (4)
 * M5x10mm screw (4)
@@ -37,7 +37,7 @@ Fasteners:
 * M3x15mm screw for limit switch (2)
 * M3x10mm screw for stepper motor (4)
 
-3D-printed:
+**3D-printed:**
 * [X40N14 Nema 14 stepper bracket for 20x40mm extrusion](https://github.com/firepick/FireBolt/blob/master/STL/X40N14.stl) (1)
 * [X40D21B510 thrust bearing bracket](https://github.com/firepick/FireBolt/blob/master/STL/X40D21B510.stl) (1)
 * [GH17 herringbone pinion gear](https://github.com/firepick/FireGear/blob/master/H20/STL/GH17.stl) (1)
